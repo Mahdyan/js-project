@@ -1,0 +1,43 @@
+.box{
+    background-color: red;
+    width: 400px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+    margin: auto;
+    /* display: flex;
+    justify-content: center;
+    align-items: center; */
+    
+
+}
+
+
+
+
+.btns{
+    margin-top: 20px;
+    /* display: flex;
+    flex-wrap: wrap; */
+}
+
+input {
+    padding: 10px;
+    margin: 5px;
+    font-size: 20px;
+    border: 1px solid gold;
+    border-radius: 8px;
+}
+
+#convertBtn{
+    border: none;
+    padding: 10px;
+    margin-right: 10px;
+    font-size: 20px;
+    border-radius: 8px;
+    width: 262px;
+    background-color: black;
+    color: white;
+
+
+}

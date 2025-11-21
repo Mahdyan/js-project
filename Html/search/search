@@ -1,0 +1,140 @@
+The formula for converting length from inch to meter is:
+
+✅ 1 inch = 0.0254 meter
+
+Conversion formula:
+
+meters
+=
+inches
+×
+0.0254
+meters=inches×0.0254
+
+Example:
+
+If you have 10 inches:
+
+10
+×
+0.0254
+=
+0.254
+ meter
+10×0.0254=0.254 meter
+
+*******************************************************************
+
+
+1 — Inline vs. Internal vs. External JavaScript
+Inline JavaScript:
+
+This is when you write JavaScript code directly inside an HTML element.
+
+Example:
+;  <button onclick="alert('Hello')">Click</button>
+
+Pros:
+
+Simple and fast for very small tasks.
+
+Cons:
+
+Not organized.
+
+Hard to maintain.
+
+Mixes HTML with JavaScript (not professional).
+
+Internal JavaScript
+
+This is when you place JavaScript inside a <script> tag within the HTML file.
+
+Example:
+<script>
+  function sayHello() {
+    alert("Hello!");
+  }
+</script>
+
+Pros:
+
+Better than inline.
+
+Good for small/medium projects.
+
+Cons:
+
+Makes the HTML page bigger.
+
+Not reusable across multiple pages.
+
+External JavaScript
+
+This is the best and most professional method.
+You write JavaScript in a separate file like:
+script.js
+
+Then link it in HTML:
+
+<script src="script.js"></script>
+
+Pros:
+
+Clean and organized code.
+
+Reusable in many pages.
+
+Browser caches the file → better performance.
+
+Best practice in real projects.
+
+Cons:
+
+Requires an extra file (very small drawback).
+
+2 — addEventListener vs. onClick
+onClick
+
+A simple event handler placed directly in HTML or assigned once in JavaScript.
+
+HTML Example:
+<button onclick="myFunction()">Click</button>
+
+JavaScript Example:
+button.onclick = function () {
+    console.log("Clicked");
+};
+
+Pros:
+
+Very easy to use.
+
+Cons:
+
+You cannot add multiple events to the same element (it replaces the previous one).
+
+Not good for large projects.
+
+✅ addEventListener()
+
+The most recommended and powerful way to attach events.
+
+Example:
+button.addEventListener("click", function () {
+    console.log("Clicked!");
+});
+
+Pros:
+
+You can add multiple event listeners to the same element.
+
+More organized and clean.
+
+Perfect for modern applications.
+
+Supports advanced event options.
+
+Cons:
+
+Slightly more typing (but worth it).
